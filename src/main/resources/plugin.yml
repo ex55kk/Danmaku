@@ -1,0 +1,12 @@
+name: Danmaku
+version: '1.2.0'
+main: cn.danmaku.Danmaku
+api-version: '26.2'
+description: 原版客户端的个人滚动弹幕与渐变编辑器
+permissions:
+  danmaku.use:
+    description: 发送弹幕与管理个人偏好
+    default: true
+  danmaku.admin:
+    description: 管理全局规则和发送超级弹幕
+    default: op

@@ -1,0 +1,35 @@
+# Danmaku | Paper 26.2
+# 全局规则。冷却 0–3600 秒，长度 1–256 个 Unicode 码点。
+cooldown: 3
+maxlength: 50
+
+# 只用于新玩家和恢复默认。已有档案不会被 reload 覆盖。
+defaults:
+  enabled: true
+  size: 1.0              # 0.5–2.0
+  view-size-mode: ORIGINAL  # ORIGINAL / MULTIPLY / FIXED
+  view-multiplier: 1.0      # 0.1–5，乘以发送字号
+  view-fixed-size: 1.0      # 0.05–5，统一基础字号
+  color: '#FFFFFF'
+  gradient: false
+  reverse: false
+  stops: ['#FF577B', '#FFB347', '#69ECD1', '#82A4FF']
+  region: TOP            # TOP / MIDDLE / BOTTOM / FULL / CUSTOM
+  # 相机局部坐标，向上为正。±100 对应标准 70° 视野的上下沿。
+  upper-y: 94            # -300 到 300，两条边界间距至少 40
+  lower-y: -94
+  custom-start: 10       # 从上往下，0–99
+  custom-end: 50         # 1–100，须大于起点
+  custom-anchor: TOP     # TOP / CENTER / BOTTOM
+  speed: 1.0             # 0.25–3.0
+  names: false
+  chat: false
+
+render:
+  max-per-viewer: 8      # 1–24
+  max-total: 480         # 1–2000
+  interval-ticks: 2      # 1–5
+  spawns-per-frame: 24   # 1–128
+
+# 所有发送路径共用的每秒接收上限，1–200
+messages-per-second: 40
